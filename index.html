@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Joseph Nana Solomon | Cyber Security Professional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo" aria-label="Home">C&C</a>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active-link">Home</a></li>
+                    <li><a href="#work" class="nav-link">Work</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="hero-greeting">HELLO, I'M JOSEPH</span>
+                    <h1 class="hero-title">Joseph Nana Solomon<br><span class="highlight">Cyber Security</span></h1>
+                    <p class="hero-desc">
+                        An ethical hacker and also specialise in blue team operations. Protecting digital assets and
+                        securing networks from potential threats.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#work" class="btn btn-primary">View Projects →</a>
+                        <a href="#contact" class="btn btn-outline">Let's connect</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="GitHub" target="_blank"><i class="social-icon">📌</i> GitHub</a>
+                        <a href="#" aria-label="LinkedIn" target="_blank"><i class="social-icon">🔗</i> LinkedIn</a>
+                        <a href="#" aria-label="Twitter" target="_blank"><i class="social-icon">🐦</i> Twitter</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-blob">
+                        <img src="assets/hero-photo.jpg" alt="Joseph Nana Solomon" class="hero-photo"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="hero-initial" style="display: none;">C&C</div>
+                    </div>
+                    <div class="floating-badge badge-1">🔒 Ethical Hacker</div>
+                    <div class="floating-badge badge-2">🛡️ Blue Team</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="work section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">My projects & operations</span>
+                    <h2 class="section-title">Securing systems<br>one challenge at a time</h2>
+                </div>
+                <div class="projects-grid" id="projects-grid"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about section">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <div class="about-img-placeholder">
+                        <img src="assets/about-photo.jpg" alt="Joseph Nana Solomon" class="about-photo"
+                            onerror="this.style.display='none'; this.parentElement.style.background='#1a1a2e'; this.parentElement.innerHTML='<span>Joseph<br>Solomon</span>'">
+                        <span style="display: none;">Joseph<br>Solomon</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">Who I am</span>
+                    <h2 class="section-title">Ethical Hacker &<br>Blue Team Specialist</h2>
+                    <p class="about-text">
+                        Started my cyber security journey at Cyber Warfare Command. I'm passionate about identifying
+                        vulnerabilities and strengthening defense mechanisms to protect critical infrastructure.
+                    </p>
+                    <p class="about-text">
+                        I base in Abuja and I work at Cyber Warfare Command, where I focus on threat detection, incident
+                        response, and security operations. When I'm not defending networks, I enjoy CTF challenges and
+                        exploring new attack vectors to better understand defense strategies.
+                    </p>
+                    <div class="skills">
+                        <span>🐧 Ubuntu</span>
+                        <span>⚡ Kali Linux</span>
+                        <span>🔍 Burpsuite</span>
+                        <span>🐍 Python</span>
+                        <span>🎨 CSS</span>
+                        <span>🛡️ Blue Team Ops</span>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Let's connect →</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container contact-container">
+                <div class="contact-left">
+                    <span class="section-tag">Get in touch</span>
+                    <h2 class="section-title">Secure your systems<br>or collaborate with me.</h2>
+                    <p class="contact-desc">
+                        Whether you need a security assessment, want to collaborate on a project, or just discuss cyber
+                        security — I'm always open to connecting.
+                    </p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span>📧</span>
+                            <a href="mailto:nanah.afrika@gmail.com">nanah.afrika@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span>📍</span>
+                            <span>Abuja, Nigeria</span>
+                        </div>
+                        <div class="contact-item">
+                            <span>🏢</span>
+                            <span>Cyber Warfare Command</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email address" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4"
+                                placeholder="Tell me about your security needs or collaboration opportunities..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Send message →</button>
+                        <p class="form-feedback" id="formFeedback"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">© 2025 Joseph Nana Solomon — Securing the digital frontier | Cyber Warfare Command</p>
+            <div class="footer-links">
+                <a href="#">Contact</a>
+                <a href="#">Certifications</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
